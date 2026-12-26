@@ -3,8 +3,6 @@ import { init } from "ityped";
 import { useEffect, useRef } from "react";
 import { motion, useAnimation } from "framer-motion";
 import { useInView } from "react-intersection-observer";
-import { Worker, Viewer } from '@react-pdf-viewer/core';
-import '@react-pdf-viewer/core/lib/styles/index.css';
 import styled from "styled-components";
 
 const Button = styled(motion.button)`
@@ -81,13 +79,23 @@ export default function Intro() {
             style={{
               overflow: "hidden",
               width: "100%",
+              height: "100%",
+              minHeight: "600px",
               borderRadius: "8px",
             }}
           >
+            <iframe
+              src="/Avinash_Kumar.pdf"
+              title="Avinash Kumar Resume"
+              style={{
+                width: "100%",
+                height: "100%",
+                minHeight: "600px",
+                border: "none",
+                borderRadius: "8px",
+              }}
+            />
           </div>
-        <Worker workerUrl={`https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js`}>
-          <Viewer fileUrl="/Avinash_Kumar.pdf" />
-        </Worker>
       </motion.div>
       <motion.div className="right" animate={animation}>
         <div className="wrapper">
