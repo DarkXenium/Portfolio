@@ -68,8 +68,8 @@ export default function Intro() {
 
   const downloadResume = () => {
     const link = document.createElement("a");
-    link.href = "/public/Avinash_Kumar.pdf";
-    link.download = "Avinash_Kumar.pdf";
+    link.href = "/Avinash_Kumar_Resume.pdf";
+    link.download = "Avinash_Kumar_Resume.pdf";
     link.click();
   };
 
@@ -78,7 +78,7 @@ export default function Intro() {
       <motion.div className="left resume-holder" animate={animationLeft}>
         <div
           className="pdfContainer"
-          onClick={() => window.open("/Avinash_Kumar.pdf", "_blank")}
+          onClick={() => window.open("/Avinash_Kumar_Resume.pdf", "_blank")}
           title="Click to open full PDF in a new tab"
           style={{
             overflow: "hidden",
@@ -87,7 +87,7 @@ export default function Intro() {
           }}
         >
           <Worker workerUrl={`https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js`}>
-            <Viewer fileUrl="/Avinash_Kumar.pdf" defaultScale={SpecialZoomLevel.PageWidth} />
+            <Viewer fileUrl="/Avinash_Kumar_Resume.pdf" defaultScale={SpecialZoomLevel.PageWidth} />
           </Worker>
         </div>
       </motion.div>
@@ -109,7 +109,7 @@ export default function Intro() {
             >
               Download
             </Button>
-            <div onClick={() => window.open("Avinash_Kumar.pdf", "_blank")}>
+            <div onClick={() => window.open("/Avinash_Kumar_Resume.pdf", "_blank")}>
               <Button
                 whileHover={{ scale: 0.9 }}
                 id={"driveBtn"}
