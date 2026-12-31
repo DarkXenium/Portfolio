@@ -1,5 +1,5 @@
 @import "../../global.scss";
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap");
 
 .progress {
   background-color: $mainColor;
@@ -9,7 +9,7 @@
   align-items: center;
 
   h1 {
-    color: white;
+    color: #354B34;
     font-size: 5vmin;
     // margin-top: 8%;
     padding: 30px;
@@ -25,8 +25,8 @@
   h3 {
     overflow: hidden;
     font-family: "Roboto Mono", monospace;
-    color: white;
-    font-weight: 400;
+    color: #354B34;
+    font-weight: 600;
     font-size: 3vmin;
     padding-bottom: 10px;
     margin: 4px;
@@ -57,10 +57,10 @@
       width: 200px;
       height: 80px;
       text-align: center;
-      background-color: #808080;
+      background-color: #354B34;
       transform: perspective(1000px) rotate(-30deg) skew(25deg) translate(0, 0);
       transition: 0.5s;
-      box-shadow: -30px 30px 10px rgba(0, 0, 0, 0.5);
+      box-shadow: -30px 30px 10px rgba(53, 75, 52, 0.25);
 
       &:hover {
         transform: scale(1.1);
@@ -76,9 +76,9 @@
 
       h2 {
         font-size: 3vmin;
-        color: whitesmoke;
+        color: #D2D7B4;
         display: flex;
-        font-weight: 180;
+        font-weight: 600;
         align-items: center;
         justify-content: center;
         overflow: hidden;
@@ -86,7 +86,7 @@
         @include mobile {
           font-size: 12px;
           padding: 6px;
-          font-weight: 300;
+          font-weight: 600;
         }
       }
 

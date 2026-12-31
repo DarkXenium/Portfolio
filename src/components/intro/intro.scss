@@ -1,10 +1,13 @@
 @import "../../global.scss";
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap");
 
 .intro {
     background-color: $mainColor;
     display: flex;
     height: 140%;
+    padding-top: 84px;
+    box-sizing: border-box;
+    position: relative;
 
     @include mobile {
         flex-direction: column;
@@ -12,17 +15,17 @@
     }
 
     h2 {
-        color: white;
+        color: #354B34;
     }
 
     h1 {
-        color: white;
-        font-weight: 400;
+        color: #354B34;
+        font-weight: 600;
         font-size: 20px;
     }
 
     h3 {
-        color: white;
+        color: #354B34;
     }
 
     .left {
@@ -156,7 +159,7 @@
             h2 {
                 font-family: "Roboto Mono", monospace;
                 font-size: 3vmin;
-                font-weight: 18;
+                font-weight: 500;
                 margin-right: 10vmin;
                 padding: 10px;
 
@@ -180,7 +183,7 @@
 
                 span {
                     font-size: inherit;
-                    color: rgb(98, 0, 211);
+                    color: #354B34;
                 }
 
                 .ityped-cursor {
@@ -245,6 +248,40 @@
 .pdfContainer {
     height: 100%;
     overflow: hidden;
+    position: relative;
+    cursor: pointer;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 10px;
+    transition: transform 0.25s ease;
+
+    &:hover {
+        transform: translateY(-2px);
+    }
+
+    // Let mouse-wheel scroll pass straight through & remove inner viewer shadows/gaps
+    .rpv-core__viewer,
+    .rpv-core__inner-pages,
+    .rpv-core__inner-page,
+    .rpv-core__page-layer,
+    .rpv-core__canvas-layer {
+        pointer-events: none !important;
+        overflow: hidden !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+    }
+
+    canvas {
+        display: block;
+        width: 100% !important;
+        height: auto !important;
+        border-radius: 10px;
+        box-shadow: 0 12px 32px rgba(53, 75, 52, 0.2);
+    }
 }
 
 .pdfContainer,

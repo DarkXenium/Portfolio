@@ -1,9 +1,20 @@
 import "./topbar.scss"
 import { motion } from "framer-motion";
+import { useEffect, useState } from "react";
 
 export default function Topbar({ menuOpen, setMenuOpen }) {
+    const [scrolled, setScrolled] = useState(false);
+
+    useEffect(() => {
+        const container = document.querySelector(".section");
+        if (!container) return;
+        const onScroll = () => setScrolled(container.scrollTop > 40);
+        container.addEventListener("scroll", onScroll, { passive: true });
+        return () => container.removeEventListener("scroll", onScroll);
+    }, []);
+
     return (
-        <div className={"topbar " + (menuOpen && "active")}>
+        <div className={"topbar " + (menuOpen ? "active " : "") + (scrolled ? "scrolled" : "")}>
             <motion.div className="wrapper"
                 initial={{
                     opacity: 0,

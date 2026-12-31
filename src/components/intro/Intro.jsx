@@ -11,13 +11,13 @@ const Button = styled(motion.button)`
   padding: 2vmin 3rem;
   margin: 2vmin 2vmin 3vmin 0;
   font-size: 1rem;
-  border: 2px solid #fff;
+  border: 2px solid #354B34;
   border-radius: 4px;
   outline: none;
   cursor: pointer;
   background: transparent;
   overflow: hidden;
-  color: #fff;
+  color: #354B34;
 `;
 export default function Intro() {
   const textRef = useRef();
@@ -78,10 +78,12 @@ export default function Intro() {
       <motion.div className="left resume-holder" animate={animationLeft}>
         <div
           className="pdfContainer"
+          onClick={() => window.open("/Avinash_Kumar.pdf", "_blank")}
+          title="Click to open full PDF in a new tab"
           style={{
             overflow: "hidden",
             width: "100%",
-            borderRadius: "8px",
+            borderRadius: "10px",
           }}
         >
           <Worker workerUrl={`https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js`}>
@@ -91,16 +93,16 @@ export default function Intro() {
       </motion.div>
       <motion.div className="right" animate={animation}>
         <div className="wrapper">
-          <h1>Resume</h1>
+          <h1>About &amp; CV</h1>
           <div className="btnContainers">
             <Button
               onClick={downloadResume}
               whileHover={{ scale: 0.9 }}
               whileTap={{
                 scale: 0.95,
-                backgroundColor: "rgb(98, 0, 211)",
+                backgroundColor: "#354B34",
                 border: "none",
-                color: "#000",
+                color: "#D2D7B4",
               }}
               initial={{ opacity: 0 }}
               animate={{ opacity: 1, transition: { duration: 1.5 } }}
@@ -113,9 +115,9 @@ export default function Intro() {
                 id={"driveBtn"}
                 whileTap={{
                   scale: 0.95,
-                  backgroundColor: "rgb(98, 0, 211)",
+                  backgroundColor: "#354B34",
                   border: "none",
-                  color: "#000",
+                  color: "#D2D7B4",
                 }}
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1, transition: { duration: 1.5 } }}
@@ -126,7 +128,7 @@ export default function Intro() {
                     id="previewSVG"
                     width="24px"
                     height="24px"
-                    fill="#6200d3"
+                    fill="#354B34"
                     viewBox="0 0 24 24"
                     xmlns="http://www.w3.org/2000/svg"
                   >

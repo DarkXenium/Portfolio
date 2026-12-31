@@ -1,5 +1,5 @@
 @import "../../global.scss";
-@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@100&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&display=swap");
 
 .works {
   display: flex;
@@ -15,7 +15,7 @@
     z-index: 1;
     top: 18px;
     font-size: 38px;
-    color: white;
+    color: #354B34;
 
   }
 
@@ -30,7 +30,7 @@
     z-index: 1;
     top: 0px;
     font-size: 22px;
-    color: white;
+    color: #354B34;
 
     @include mobile {
       margin: 10px 10px;
@@ -83,7 +83,7 @@
       .item {
         width: 650px;
         height: 100%;
-        background-color: #6200d3;
+        background-color: #354B34;
         border-radius: 20px;
         display: flex;
         overflow: hidden;
@@ -127,7 +127,7 @@
               width: 60px;
               height: 60px;
               border-radius: 50%;
-              background-color: rgb(245, 179, 155);
+              background-color: #D2D7B4;
               display: flex;
               align-items: center;
               justify-content: center;
@@ -150,7 +150,7 @@
 
             h2 {
               font-size: 20px;
-              color: white;
+              color: #D2D7B4;
 
               @include mobile {
                 font-size: 15px;
@@ -160,7 +160,7 @@
             }
 
             p {
-              color: white;
+              color: #D2D7B4;
               font-size: 13px;
 
               @include mobile {
@@ -177,7 +177,7 @@
               cursor: pointer;
 
               a {
-                color: crimson;
+                color: #D2D7B4;
                 text-decoration: none;
 
                 @include mobile {

@@ -1,0 +1,107 @@
+@media (hover: hover) and (pointer: fine) {
+  html.sage-cursor-active,
+  html.sage-cursor-active *,
+  html.sage-cursor-active a,
+  html.sage-cursor-active button,
+  html.sage-cursor-active input,
+  html.sage-cursor-active textarea,
+  html.sage-cursor-active select,
+  html.sage-cursor-active [role="button"] {
+    cursor: none !important;
+  }
+}
+
+.sage-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 99999;
+  opacity: 0;
+  will-change: transform;
+  overflow: visible !important;
+  transition: opacity 0.2s ease;
+
+  &.visible {
+    opacity: 1;
+  }
+
+  .sage-cursor-svg {
+    display: block;
+    overflow: visible !important;
+    filter: drop-shadow(0 4px 8px rgba(31, 51, 41, 0.35));
+    transform-origin: 6px 4px;
+    transition: transform 0.14s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  &.is-pointer .sage-cursor-svg {
+    transform-origin: 11px 4px;
+  }
+
+  &.is-pressed .sage-cursor-svg {
+    transform: scale(0.86);
+  }
+
+  .aurora-blob {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .blob-1 {
+    animation: sageAurora1 3.6s ease-in-out infinite alternate;
+  }
+
+  .blob-2 {
+    animation: sageAurora2 4.2s ease-in-out infinite alternate;
+  }
+
+  .blob-3 {
+    animation: sageAurora3 3.1s ease-in-out infinite alternate;
+  }
+
+  .blob-4 {
+    animation: sageAurora4 4.8s ease-in-out infinite alternate;
+  }
+}
+
+@keyframes sageAurora1 {
+  0% {
+    transform: translate(-6px, -4px) scale(0.9) rotate(0deg);
+  }
+  100% {
+    transform: translate(7px, 6px) scale(1.25) rotate(35deg);
+  }
+}
+
+@keyframes sageAurora2 {
+  0% {
+    transform: translate(6px, 5px) scale(1.1) rotate(0deg);
+  }
+  100% {
+    transform: translate(-7px, -6px) scale(0.95) rotate(-40deg);
+  }
+}
+
+@keyframes sageAurora3 {
+  0% {
+    transform: translate(-4px, 7px) scale(0.85);
+  }
+  100% {
+    transform: translate(9px, -3px) scale(1.2);
+  }
+}
+
+@keyframes sageAurora4 {
+  0% {
+    transform: translate(5px, -6px) scale(1.15);
+  }
+  100% {
+    transform: translate(-6px, 8px) scale(0.9);
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .sage-cursor {
+    display: none !important;
+  }
+}

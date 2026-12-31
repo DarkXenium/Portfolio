@@ -8,6 +8,7 @@ import Skills from "./components/skills/Skills";
 import Landing from "./components/landing/Landing";
 import Project from "./components/projects/Project";
 import Experience from "./components/workExperience/WorkExperience";
+import SageCursor from "./components/common/SageCursor";
 import { useState } from "react";
 import "./app.scss";
 
@@ -16,6 +17,7 @@ function App() {
 
   return (
     <div className="app">
+      <SageCursor />
       <Topbar menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
       <Menu menuOpen={menuOpen} setMenuOpen={setMenuOpen} />
       <div className="section">

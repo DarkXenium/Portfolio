@@ -84,7 +84,7 @@ export default function Work() {
         {data.map((d) => (
           <div key={d.id} className="container">
             <motion.div className="item"
-              whileHover={{ opacity: 1, backgroundColor: "#3c38b0", scale: 0.99 }}
+              whileHover={{ opacity: 1, backgroundColor: "#354B34", scale: 0.99 }}
               transition={{ duration: 1 }}
 
             >

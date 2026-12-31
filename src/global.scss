@@ -1,8 +1,8 @@
-$mainColor: rgb(26, 26, 26);
+$mainColor: #D2D7B4;
 
 $width: 1024px;
 
-$secondaryColor : #6200d3;
+$secondaryColor : #354B34;
 
 @mixin mobile {
     @media (max-width: #{$width}){

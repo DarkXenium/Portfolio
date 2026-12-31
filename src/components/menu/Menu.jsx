@@ -14,7 +14,7 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           onClick={() => setMenuOpen(false)}
           whileHover={{
             scale: 1.1,
-            textShadow: "0px 0px 8px white",
+            textShadow: "0px 0px 8px #D2D7B4",
             originX: 0,
           }}
         >
@@ -24,7 +24,7 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           onClick={() => setMenuOpen(false)}
           whileHover={{
             scale: 1.1,
-            textShadow: "0px 0px 8px white",
+            textShadow: "0px 0px 8px #D2D7B4",
             originX: 0,
           }}
         >
@@ -34,7 +34,7 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           onClick={() => setMenuOpen(false)}
           whileHover={{
             scale: 1.1,
-            textShadow: "0px 0px 8px white",
+            textShadow: "0px 0px 8px #D2D7B4",
             originX: 0,
           }}
         >
@@ -44,7 +44,7 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           onClick={() => setMenuOpen(false)}
           whileHover={{
             scale: 1.1,
-            textShadow: "0px 0px 8px white",
+            textShadow: "0px 0px 8px #D2D7B4",
             originX: 0,
           }}
         >
@@ -54,7 +54,7 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           onClick={() => setMenuOpen(false)}
           whileHover={{
             scale: 1.1,
-            textShadow: "0px 0px 8px white",
+            textShadow: "0px 0px 8px #D2D7B4",
             originX: 0,
           }}
         >
@@ -64,7 +64,7 @@ export default function Menu({ menuOpen, setMenuOpen }) {
           onClick={() => setMenuOpen(false)}
           whileHover={{
             scale: 1.1,
-            textShadow: "0px 0px 8px white",
+            textShadow: "0px 0px 8px #D2D7B4",
             originX: 0,
           }}
         >

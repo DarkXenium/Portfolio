@@ -90,7 +90,7 @@ export default function Profiles() {
             dragConstraints={{ left: 0, top: 0, right: 0, bottom: 0 }}
             dragElastic={0.5}
             whileHover={{
-              backgroundColor: "#f2eee1",
+              backgroundColor: "#E5E8CE",
               rotateY: "15deg",
               scale: 1.1,
             }}

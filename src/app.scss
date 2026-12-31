@@ -4,9 +4,9 @@
   height: 100vh;
   .section {
     width: 100%;
-    height: calc(100vh - 70px);
+    height: 100vh;
     position: relative;
-    top: 70px;
+    top: 0;
     // scroll-snap-type: smooth;
     // scroll-snap-type: y mandatory;
 
@@ -19,7 +19,7 @@
     }
     
     &::-webkit-scrollbar-thumb {
-      background-color: #6200d3;
+      background-color: #354B34;
       border-radius: 10px;
     }
 
@@ -46,18 +46,18 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #D2D7B4;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: #354B34;
 }
 
 .App-link {
-  color: #61dafb;
+  color: #354B34;
 }
 
 @keyframes App-logo-spin {
