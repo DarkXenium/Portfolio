@@ -4,8 +4,10 @@
 .intro {
     background-color: $mainColor;
     display: flex;
-    height: 140%;
+    height: auto;
+    min-height: 115vh;
     padding-top: 84px;
+    padding-bottom: 64px;
     box-sizing: border-box;
     position: relative;
 
@@ -246,8 +248,8 @@
 }
 
 .pdfContainer {
-    height: 100%;
-    overflow: hidden;
+    height: auto;
+    overflow: visible;
     position: relative;
     cursor: pointer;
     background: transparent !important;
@@ -295,13 +297,14 @@
     display: none;
 }
 
-/* ensure react-pdf-viewer internal containers don't force scrollbars */
+/* ensure react-pdf-viewer internal containers grow naturally with the full PDF page */
 .pdfContainer .rpv-core__viewer,
 .pdfContainer .rpv-core__page,
+.pdfContainer .rpv-core__inner-pages,
 .pdfContainer .rpv-core__inner-page,
 .pdfContainer .rpv-core__page-layer {
-    overflow: hidden !important;
-    height: 100% !important;
+    overflow: visible !important;
+    height: auto !important;
 }
 
 @media screen and (max-width: 768px) {
