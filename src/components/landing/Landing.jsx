@@ -39,11 +39,6 @@ export default function Landing() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
         >
-          <div className="sunlit-brand">
-            <span className="brand-orb" aria-hidden="true" />
-            <span className="brand-name">Avinash Kumar</span>
-          </div>
-
           <h1 className="sunlit-headline">
             Software crafted
             <br />
@@ -51,7 +46,7 @@ export default function Landing() {
           </h1>
 
           <p className="sunlit-subtitle">
-            I&apos;m Avinash — a Software Engineer at Thomson Reuters building
+            I&apos;m <strong className="animated-name">Avinash</strong> — a Software Engineer at Thomson Reuters building
             resilient distributed backends and calm, tactile web experiences.
           </p>
 
