@@ -141,7 +141,7 @@ export default function Intro() {
             </div>
           </div>
           <h2 className="introParagraph">
-            As a dedicated Software Engineer based in Bangalore with 2.5+ years of professional experience, I’ve contributed to impactful projects at SafeSend and CuriousJr. My core strengths lie in full-stack development, with expertise in C#, .NET, React JS, and MS SQL — delivering robust back-end systems and seamless front-end experiences.
+            As a dedicated Software Engineer based in Bangalore with over 3 years of professional experience, I’ve contributed to impactful projects at SafeSend and CuriousJr. My core strengths lie in full-stack development, with expertise in C#, .NET, React JS, and MS SQL — delivering robust back-end systems and seamless front-end experiences.
             I hold certifications in Azure, React JS, SQL, front-end development, and both high-level and low-level system design. My passion for continuous learning and clean, scalable code makes me a reliable and growth-focused contributor to any development team.
           </h2>
           <h1>Some of things I am interested in </h1>
